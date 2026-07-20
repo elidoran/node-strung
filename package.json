@@ -42,9 +42,9 @@
   "bugs": "http://github.com/elidoran/node-strung/issues",
   "devDependencies": {
     "coveralls": "^3.1.0",
-    "eslint": "^7.27.0",
+    "eslint": "^10.7.0",
     "nave": "^3.2.2",
-    "tap": "^15.0.9",
+    "tap": "^21.7.4",
     "through2": "^4.0.2"
   },
   "dependencies": {},
